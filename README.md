@@ -26,3 +26,12 @@ Do not publish personal or confidential information in this public repository.
 3. Confirm accessible styles and mobile behavior.
 4. Implement approved theme and companion plugin for WordPress.
 
+
+## Approved brand assets (December 2026)
+- Header: `assets/branding/02-secondary-horizontal.webp`
+- Footer: `assets/branding/01-primary-stacked.webp`
+- Favicon: `assets/branding/03-icon-mark.webp`
+- Logo and heading family: **EB Garamond** (Google Fonts)
+- Interface and small lettering: **Inter** (Google Fonts)
+- Palette: midnight blue `#081B34`, silver `#C2CFDC`, platinum `#E4ECF5`, champagne gold `#D9B66F`
+- See `assets/branding/README.md` for the brand guide.

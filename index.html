@@ -4,11 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#081B34" />
+  <link rel="icon" type="image/webp" href="./assets/branding/03-icon-mark.webp" />
   <meta name="description" content="El Paso Hills Church — bilingual website design prototype. Sample content only." />
   <title>El Paso Hills Church | Website Concept</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root { --night:#081B34; --night2:#0C2542; --slate:#112D4D; --steel:#1E3C5B; --ivory:#F1F5FA; --mist:#B9C8D8; --silver:#C2CFDC; --silver-bright:#E4ECF5; --gold:#D9B66F; --outline:rgba(194,207,220,.22); --container:1160px; }
     * { box-sizing:border-box; }
@@ -20,7 +21,7 @@
     button:focus-visible, a:focus-visible { outline:2px solid var(--silver); outline-offset:5px; }
     .shell { width:min(calc(100% - 42px),var(--container)); margin-inline:auto; }
     .eyebrow { text-transform:uppercase; color:var(--gold); letter-spacing:.22em; font-size:10px; font-weight:700; line-height:1.5; }
-    .display, h1, h2, h3, blockquote { font-family:'Cormorant Garamond',Georgia,serif; font-weight:500; letter-spacing:-.023em; }
+    .display, h1, h2, h3, blockquote { font-family:'EB Garamond',Georgia,serif; font-weight:500; letter-spacing:-.023em; }
     h1,h2,h3,p { margin-top:0; }
     h2 { font-size:clamp(43px,6vw,74px); line-height:.98; margin-bottom:20px; }
     p { color:var(--mist); line-height:1.84; font-size:14px; }
@@ -29,10 +30,9 @@
     .site-header { position:absolute; z-index:50; inset:29px 0 auto; height:95px; border-bottom:1px solid rgba(255,255,255,.12); }
     .header-inner { display:flex; height:100%; justify-content:space-between; align-items:center; gap:25px; }
     .brand { display:flex; align-items:center; gap:13px; flex-shrink:0; }
-    .brand-mark { width:37px; height:44px; display:block; overflow:visible; }
-    .brand-name { display:flex; flex-direction:column; line-height:1; }
-    .brand-name strong { font-family:'Cormorant Garamond',Georgia,serif; font-size:24px; font-weight:600; letter-spacing:.025em; white-space:nowrap; }
-    .brand-name small { margin-top:5px; color:var(--silver); font-size:8px; letter-spacing:.43em; font-weight:700; }
+    .brand-logo { display:block; height:auto; max-width:100%; object-fit:contain; }
+    .brand-logo--horizontal { width:clamp(230px,27vw,370px); }
+    .brand-logo--stacked { width:265px; max-width:min(100%,265px); }
     .desktop-nav { display:flex; align-items:center; gap:28px; margin-left:auto; }
     .desktop-nav a { font-size:11px; font-weight:600; color:rgba(241,245,250,.84); transition:color .2s; }
     .desktop-nav a:hover, .desktop-nav a:focus-visible { color:var(--silver); }
@@ -46,7 +46,7 @@
     .mobile-menu { position:fixed; z-index:49; top:0; left:0; right:0; bottom:0; padding:145px 25px 50px; background:#081B34f5; backdrop-filter:blur(24px); opacity:0; visibility:hidden; transform:translateY(-12px); transition:opacity .25s,transform .25s,visibility .25s; }
     .mobile-menu.open { opacity:1; visibility:visible; transform:translateY(0); }
     .mobile-menu nav { display:flex; flex-direction:column; gap:0; }
-    .mobile-menu a { padding:19px 0; border-bottom:1px solid var(--outline); font-family:'Cormorant Garamond',serif; font-size:31px; }
+    .mobile-menu a { padding:19px 0; border-bottom:1px solid var(--outline); font-family:'EB Garamond',serif; font-size:31px; }
     .mobile-menu .fine { font-size:11px; color:var(--mist); letter-spacing:.06em; margin-top:30px; }
     .hero { position:relative; min-height:760px; min-height:min(850px,95svh); display:flex; align-items:center; overflow:hidden; isolation:isolate; padding-top:120px; background:#0E2946; }
     .hero-picture { position:absolute; inset:0; z-index:-3; background: radial-gradient(circle at 78% 24%,rgba(104,160,211,.24),transparent 23%),radial-gradient(ellipse at 60% 45%,#274768,#081B32 58%); }
@@ -80,7 +80,7 @@
     .photo-edge { position:absolute; z-index:2; width:80px; height:80px; border:1px solid var(--silver); border-right:0; border-bottom:0; left:-22px; top:-22px; pointer-events:none; }
     .photo-caption { font-size:9px; letter-spacing:.12em; color:var(--mist); margin-top:15px; text-transform:uppercase; }
     .intro-copy { max-width:510px; }
-    .intro-copy .lead { font-family:'Cormorant Garamond',serif; font-size:clamp(24px,3.1vw,34px); line-height:1.26; color:var(--ivory); margin-bottom:21px; }
+    .intro-copy .lead { font-family:'EB Garamond',serif; font-size:clamp(24px,3.1vw,34px); line-height:1.26; color:var(--ivory); margin-bottom:21px; }
     .three-pillars { display:flex; gap:30px; margin-top:41px; padding-top:26px; border-top:1px solid var(--outline); }
     .pillar { display:flex; align-items:center; gap:10px; font-size:11px; font-weight:600; color:#E9EEF5; }
     .pillar svg { width:20px; height:20px; color:var(--silver); stroke-width:1.4; }
@@ -120,7 +120,7 @@
     .city-inner p { max-width:440px; margin:0; }
     .site-footer { background:#06172A; padding:65px 0 27px; }
     .footer-top { display:flex; align-items:start; justify-content:space-between; gap:30px; padding-bottom:61px; }
-    .footer-tagline { max-width:310px; font-family:'Cormorant Garamond',serif; color:#E3EBF4; font-size:26px; line-height:1.18; margin:29px 0 0; }
+    .footer-tagline { max-width:310px; font-family:'EB Garamond',serif; color:#E3EBF4; font-size:26px; line-height:1.18; margin:29px 0 0; }
     .footer-links { display:flex; gap:72px; }
     .footer-links > div { display:flex; flex-direction:column; gap:15px; }
     .footer-links strong { text-transform:uppercase; font-size:10px; letter-spacing:.15em; color:var(--gold); margin-bottom:7px; }
@@ -130,10 +130,10 @@
     .reveal { opacity:0; transform:translateY(18px); transition:opacity .7s ease,transform .7s ease; }
     .reveal.in-view { opacity:1; transform:none; }
     @media (min-width:1440px) { .hero { min-height:840px; } }
-    @media (max-width:960px) { .desktop-nav { gap:16px; } .desktop-nav a { font-size:10px; } .brand-name strong { font-size:20px; } .intro-grid { gap:55px; } .footer-links { gap:40px; } }
+    @media (max-width:960px) { .desktop-nav { gap:16px; } .desktop-nav a { font-size:10px; } .brand-logo--horizontal { width:265px; } .intro-grid { gap:55px; } .footer-links { gap:40px; } }
     @media (max-width:760px) {
       .site-header { height:76px; } .desktop-nav { display:none; } .menu-toggle { display:flex; }
-      .header-actions { gap:16px; } .brand-mark { width:30px; height:37px; } .brand-name strong { font-size:19px; } .brand-name small { font-size:7px; }
+      .header-actions { gap:16px; } .brand-logo--horizontal { width:218px; }
       .hero { min-height:760px; min-height:94svh; padding-top:72px; align-items:end; }
       .hero-picture img { object-position:63% center; }
       .hero-picture:after { background:linear-gradient(0deg,#081B34 0%,rgba(6,22,42,.91) 18%,rgba(6,22,42,.46) 65%,rgba(6,22,42,.43) 100%),linear-gradient(90deg,rgba(6,22,42,.45),transparent); }
@@ -148,7 +148,7 @@
     }
     @media (max-width:450px) {
       .shell { width:calc(100% - 42px); } .brand { gap:9px; }
-      .brand-mark { width:26px; } .brand-name strong { font-size:17px; }
+      .brand-logo--horizontal { width:min(49vw,190px); }
       .site-header { inset:29px 0 auto; }
       .header-actions { gap:12px; } .menu-toggle { width:39px; height:39px; }
       h1 { font-size:clamp(65px,16.4vw,87px); line-height:.86; } h2 { font-size:49px; }
@@ -168,8 +168,7 @@
   <header class="site-header" id="top">
     <div class="shell header-inner">
       <a class="brand" href="#top" aria-label="El Paso Hills Church home">
-        <svg class="brand-mark" viewBox="0 0 38 48" fill="none" aria-hidden="true"><path d="M19 2v24M10 12h18" stroke="#C2CFDC" stroke-width="1.5"/><path d="M3 42 14 30l8 7 7-12 6 17H3Z" stroke="#C2CFDC" stroke-width="1.5"/><path d="M3 46h32" stroke="#C2CFDC" stroke-width="1.5"/></svg>
-        <span class="brand-name"><strong>EL PASO HILLS</strong><small>CHURCH</small></span>
+        <img class="brand-logo brand-logo--horizontal" src="./assets/branding/02-secondary-horizontal.webp" width="1100" height="311" alt="El Paso Hills Church" decoding="async" />
       </a>
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="#home" data-i18n="navHome">Home</a><a href="#about" data-i18n="navAbout">About</a><a href="#visit" data-i18n="navVisit">Plan a Visit</a><a href="#connect" data-i18n="navConnect">Connect</a><a href="#contact" data-i18n="navContact">Contact</a>
@@ -213,7 +212,7 @@
       <div class="city-block" id="contact"><div class="city-photo"><img src="https://images.unsplash.com/photo-1707863313405-0a153bef3383?auto=format&amp;fit=crop&amp;w=1700&amp;q=82" alt="El Paso skyline at sunset — sample local photography" loading="lazy" onerror="this.style.display='none'" /></div><div class="shell city-inner reveal"><span class="eyebrow" data-i18n="cityEyebrow">El Paso Hills Church</span><h2 data-i18n-html="cityTitle">The next chapter<br/><em>starts here.</em></h2><p data-i18n="cityBody">Church address, contact information, and social media links will be added as soon as they're provided.</p></div></div>
     </div></section>
   </main>
-  <footer class="site-footer"><div class="shell"><div class="footer-top"><div><a class="brand" href="#top" aria-label="El Paso Hills Church home"><svg class="brand-mark" viewBox="0 0 38 48" fill="none" aria-hidden="true"><path d="M19 2v24M10 12h18" stroke="#C2CFDC" stroke-width="1.5"/><path d="M3 42 14 30l8 7 7-12 6 17H3Z" stroke="#C2CFDC" stroke-width="1.5"/><path d="M3 46h32" stroke="#C2CFDC" stroke-width="1.5"/></svg><span class="brand-name"><strong>EL PASO HILLS</strong><small>CHURCH</small></span></a><p class="footer-tagline" data-i18n="footerTag">A place to belong. A faith to grow.</p></div><div class="footer-links"><div><strong data-i18n="footerExplore">Explore</strong><a href="#about" data-i18n="navAbout">About</a><a href="#visit" data-i18n="navVisit">Plan a Visit</a><a href="#connect" data-i18n="navConnect">Connect</a></div><div><strong data-i18n="footerInfo">Information</strong><span data-i18n="footerTimes">Service schedule: coming soon</span><span data-i18n="footerAddress">Address: coming soon</span><span data-i18n="footerContact">Contact: coming soon</span></div></div></div><div class="footer-bottom"><span>© <span id="year"></span> El Paso Hills Church · <span data-i18n="footerConcept">Website concept only</span></span><span data-i18n="footerDisclaimer">Stock images depict other locations and people. All text is provisional.</span></div></div></footer>
+  <footer class="site-footer"><div class="shell"><div class="footer-top"><div><a class="brand" href="#top" aria-label="El Paso Hills Church home"><img class="brand-logo brand-logo--stacked" src="./assets/branding/01-primary-stacked.webp" width="850" height="609" alt="El Paso Hills Church" decoding="async" loading="lazy" /></a><p class="footer-tagline" data-i18n="footerTag">A place to belong. A faith to grow.</p></div><div class="footer-links"><div><strong data-i18n="footerExplore">Explore</strong><a href="#about" data-i18n="navAbout">About</a><a href="#visit" data-i18n="navVisit">Plan a Visit</a><a href="#connect" data-i18n="navConnect">Connect</a></div><div><strong data-i18n="footerInfo">Information</strong><span data-i18n="footerTimes">Service schedule: coming soon</span><span data-i18n="footerAddress">Address: coming soon</span><span data-i18n="footerContact">Contact: coming soon</span></div></div></div><div class="footer-bottom"><span>© <span id="year"></span> El Paso Hills Church · <span data-i18n="footerConcept">Website concept only</span></span><span data-i18n="footerDisclaimer">Stock images depict other locations and people. All text is provisional.</span></div></div></footer>
   <script>
     (() => {
       'use strict';
